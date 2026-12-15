@@ -1,6 +1,9 @@
-# Hi, I'm gzx5418
-
-I work on AI applications, intelligent agents, and practical software tools.
+<a href="https://github.com/gzx5418/gzx5418">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gzx5418/gzx5418/main/dark_mode.svg">
+    <img alt="gzx5418 GitHub Profile" src="https://raw.githubusercontent.com/gzx5418/gzx5418/main/light_mode.svg">
+  </picture>
+</a>
 
 ## Selected Projects
 
